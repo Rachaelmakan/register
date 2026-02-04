@@ -56,6 +56,8 @@ function Register(){
 
             />
 
+            <button type='submit'>SUBMIT</button>
+
 
 
 
