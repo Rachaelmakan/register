@@ -4,7 +4,8 @@ function Register(){
     const [name1, setName1] = useState('');
     const [name2, setName2] =useState('');
     const [email, setEmail]= useState('');
-    const [password, setPassword]=useState('');
+    const [password1, setPassword1]=useState('');
+    const [password2, setPassword2]=useState('');
 
     return(
         <>
@@ -44,11 +45,11 @@ function Register(){
             required
             />
 
-            <label style={styles.label}>Password</label>
+            <label style={styles.label}> Password</label>
 
             <input
             type="password"
-            value={password}
+            value={password1}
             placeholder="Password"
             onChange={(e)=>setPassword(e.target.value)}
             style={styles.input}
@@ -56,8 +57,39 @@ function Register(){
 
             />
 
-            <button type='submit'>SUBMIT</button>
+            <label style={styles.label}> Confirm Pasword</label>
 
+            <input
+            type="confim password"
+            value={password2}
+            placeholder="confirm password"
+            onChange={(e)=>setpassword2(e.target.value)}
+            style={styles.input}
+            required
+            
+            
+            />
+
+
+            
+<button 
+  type='submit'
+  style={{
+    height: "20px",
+    width: "200px",
+    backgroundColor: "#4CAF50",
+    color: "white",
+    border: "none",
+    borderRadius: "4px",
+    cursor: "pointer",
+    fontSize: "12px",
+    fontWeight: "bold",
+    letterSpacing: "0.5px",
+  }}
+>
+  SUBMIT
+</button>
+           
 
 
 
@@ -73,13 +105,13 @@ const styles={
     label: {
         fontWeight:"bold",
         color: "purple",
-        fontSize:'20px'
+        fontSize:'20px',
         
     },
-  
+   
       input: {
         height: "20px",
-        width: "400px",
+        width: "200px",
 
       },
 
@@ -94,14 +126,22 @@ const styles={
       },
 
       h2: {
-        fontSize: "50px"
+        fontSize: "50px",
+        color: "green"
+
 
       }
+    
+    
+     
+
+      }
+    
 
 
     
 
 
-}
+
 
 export default Register;
